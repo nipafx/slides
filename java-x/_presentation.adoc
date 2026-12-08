@@ -52,9 +52,9 @@ https://jdk.java.net/27[jdk.java.net/27]
 
 *This session*:
 
-* briefly summarizes Java 22 to 25
+* +++<s>+++briefly summarizes Java 22 to 25+++</s>+++
 * goes into more detail on Java 26 and 27
-* time permitting, peeks into Java 28
+* +++<s>+++time permitting+++</s>+++ peeks into Java 28
 * is a showcase, not a tutorial
 
 *Slides* at https://slides.nipafx.dev/java-x[slides.nipafx.dev/java-x] (⇝ hit "?")
@@ -67,11 +67,10 @@ Ask *questions* at any time!
 
 // include::_prologue.adoc[]
 
-include::summary.adoc[]
+// include::summary.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>Java 22 to 25</td></tr> \
 	<tr class="toc-current"><td>Java 26</td></tr> \
 	<tr class="toc-current"><td style="padding-left: 2em;">HTTP/3</td></tr> \
 	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
@@ -84,7 +83,6 @@ include::api-updated_http3.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>Java 22 to 25</td></tr> \
 	<tr class="toc-current"><td>Java 26</td></tr> \
 	<tr><td style="padding-left: 2em;">HTTP/3</td></tr> \
 	<tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> \
@@ -97,77 +95,30 @@ include::rest_java26.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>...</td></tr> \
+	<tr><td>Java 26</td></tr> \
 	<tr class="toc-current"><td>Java 27</td></tr> \
 	<tr class="toc-current"><td style="padding-left: 2em;">Compact Object Headers</td></tr> \
-	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
-	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
-	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
 	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
-	<tr><td>...</td></tr> \
+	<tr><td>Deprecations & Removals</td></tr> \
+	<tr><td>Java 28</td></tr> \
 </table> \
 ]
 include::performance_compact-headers.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>...</td></tr> \
+	<tr><td>Java 26</td></tr> \
 	<tr class="toc-current"><td>Java 27</td></tr> \
 	<tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> \
-	<tr class="toc-current"><td style="padding-left: 2em;">Lazy Constants</td></tr> \
-	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
-	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
-	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
-	<tr><td>...</td></tr> \
-</table> \
-]
-include::api-new_lazy.adoc[]
-
-:toc: pass:[ \
-<table class="toc"> \
-	<tr><td>...</td></tr> \
-	<tr class="toc-current"><td>Java 27</td></tr> \
-	<tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> \
-	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
-	<tr class="toc-current"><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
-	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
-	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
-	<tr><td>...</td></tr> \
-</table> \
-]
-include::api-new_structured-concurrency.adoc[]
-
-:toc: pass:[ \
-<table class="toc"> \
-	<tr><td>...</td></tr> \
-	<tr class="toc-current"><td>Java 27</td></tr> \
-	<tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> \
-	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
-	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
-	<tr class="toc-current"><td style="padding-left: 2em;">PEM Encoding</td></tr> \
-	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
-	<tr><td>...</td></tr> \
-</table> \
-]
-include::api-new_pem.adoc[]
-
-:toc: pass:[ \
-<table class="toc"> \
-	<tr><td>...</td></tr> \
-	<tr class="toc-current"><td>Java 27</td></tr> \
-	<tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> \
-	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
-	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
-	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
 	<tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> \
-	<tr><td>...</td></tr> \
+	<tr><td>Deprecations & Removals</td></tr> \
+	<tr><td>Java 28</td></tr> \
 </table> \
 ]
 include::rest_java27.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>Java 22 to 25</td></tr> \
 	<tr><td>Java 26</td></tr> \
 	<tr><td>Java 27</td></tr> \
 	<tr class="toc-current"><td>Deprecations & Removals</td></tr> \
@@ -178,11 +129,48 @@ include::deprecations.adoc[]
 
 :toc: pass:[ \
 <table class="toc"> \
-	<tr><td>Java 22 to 25</td></tr> \
-	<tr><td>Java 26</td></tr> \
-	<tr><td>Java 27</td></tr> \
-	<tr><td>Deprecations & Removals</td></tr> \
+	<tr><td>...</td></tr> \
 	<tr class="toc-current"><td>Java 28</td></tr> \
+	<tr class="toc-current"><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
+	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
+	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
+	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
+</table> \
+]
+include::api-new_structured-concurrency.adoc[]
+
+:toc: pass:[ \
+<table class="toc"> \
+	<tr><td>...</td></tr> \
+	<tr class="toc-current"><td>Java 28</td></tr> \
+	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
+	<tr class="toc-current"><td style="padding-left: 2em;">PEM Encoding</td></tr> \
+	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
+	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
+</table> \
+]
+include::api-new_pem.adoc[]
+
+:toc: pass:[ \
+<table class="toc"> \
+	<tr><td>...</td></tr> \
+	<tr class="toc-current"><td>Java 28</td></tr> \
+	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
+	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
+	<tr class="toc-current"><td style="padding-left: 2em;">Lazy Constants</td></tr> \
+	<tr><td style="padding-left: 2em;">The Rest</td></tr> \
+</table> \
+]
+include::api-new_lazy.adoc[]
+
+:toc: pass:[ \
+<table class="toc"> \
+	<tr><td>...</td></tr> \
+	<tr class="toc-current"><td>Java 28</td></tr> \
+	<tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> \
+	<tr><td style="padding-left: 2em;">PEM Encoding</td></tr> \
+	<tr><td style="padding-left: 2em;">Lazy Constants</td></tr> \
+	<tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> \
 </table> \
 ]
 include::rest_java28.adoc[]
@@ -191,16 +179,18 @@ include::rest_java28.adoc[]
 // O U T R O //
 // ######### //
 
-== Java 22-27
+== Java 26-28
 
 Major achievements:
 
-* pave the on-ramp
-* add essential lower-level APIs
-* improve tooling and performance
-* introduce AOT workflow
+* finalizes core APIs
+* continues AOT work
+* improves GCs
+* starts exciting previews
 
 Get JDK 27 at https://jdk.java.net/27/[jdk.java.net/27].
+
+Get JDK 28 EA at https://jdk.java.net/28/[jdk.java.net/28].
 
 
 include::../_shared/about-slide.adoc[]
