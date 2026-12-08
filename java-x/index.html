@@ -425,9 +425,9 @@ document.getElementsByTagName( 'head' )[0].appendChild( link );</script><link hr
 		</div>
 	</div>
 	<div class="participant">
-		<a href="https://www.devfestka.de/" title="DevFest Karlsruhe"><img src="../_images/logo-devfest-karlsruhe-2026-c1ac75bf.png" alt="Logo of DevFest Karlsruhe" class="logo" style="{host-logo-style}"></a>
+		<a href="https://www.ittage.informatik-aktuell.de/" title="IT-Tage 2026"><img src="../_images/logo-it-tage-2026-3b066f2a.png" alt="Logo of IT-Tage 2026" class="logo" style="{host-logo-style}"></a>
 		<div class="name">
-			<p><a href="https://www.devfestka.de/" title="DevFest Karlsruhe website">DevFest Karlsruhe</a></p>
+			<p><a href="https://www.ittage.informatik-aktuell.de/" title="IT-Tage 2026 website">IT-Tage 2026</a></p>
 		</div>
 	</div>
 	<div class="participant">
@@ -448,9 +448,9 @@ document.getElementsByTagName( 'head' )[0].appendChild( link );</script><link hr
 		</p></div>
 	</div>
 	<div class="participant">
-		<a href="https://www.devfestka.de/" title="DevFest Karlsruhe"><img src="../_images/logo-devfest-karlsruhe-2026-c1ac75bf.png" alt="Logo of DevFest Karlsruhe" class="logo" style="{host-logo-style}"></a>
+		<a href="https://www.ittage.informatik-aktuell.de/" title="IT-Tage 2026"><img src="../_images/logo-it-tage-2026-3b066f2a.png" alt="Logo of IT-Tage 2026" class="logo" style="{host-logo-style}"></a>
 		<div class="name"><p>
-			<a href="https://www.devfestka.de/" title="DevFest Karlsruhe website">DevFest Karlsruhe</a>
+			<a href="https://www.ittage.informatik-aktuell.de/" title="IT-Tage 2026 website">IT-Tage 2026</a>
 		</p></div>
 	</div>
 </footer>
@@ -463,133 +463,10 @@ document.getElementsByTagName( 'head' )[0].appendChild( link );</script><link hr
 <section id="_lets_get_started"><h2>Let&#8217;s get started!</h2><div class="slide-content"><div class="paragraph"><p><strong>JDK 27</strong> was released in September:<br>
 <a href="https://jdk.java.net/27">jdk.java.net/27</a></p></div>
 <div class="paragraph"><p><strong>This session</strong>:</p></div>
-<div class="ulist"><ul><li><p>briefly summarizes Java 22 to 25</p></li><li><p>goes into more detail on Java 26 and 27</p></li><li><p>time permitting, peeks into Java 28</p></li><li><p>is a showcase, not a tutorial</p></li></ul></div>
+<div class="ulist"><ul><li><p><s>briefly summarizes Java 22 to 25</s></p></li><li><p>goes into more detail on Java 26 and 27</p></li><li><p><s>time permitting</s> peeks into Java 28</p></li><li><p>is a showcase, not a tutorial</p></li></ul></div>
 <div class="paragraph"><p><strong>Slides</strong> at <a href="https://slides.nipafx.dev/java-x">slides.nipafx.dev/java-x</a> (⇝ hit "?")</p></div>
 <div class="paragraph"><p>Ask <strong>questions</strong> at any time!</p></div></div></section>
-<section><section id="_java_27"><h2>Java 27</h2><div class="slide-content"><table class="toc">
-	<tr class="toc-current"><td>Java 22 to 25</td></tr>
-	<tr><td style="padding-left: 2em;">Language Features</td></tr>
-	<tr><td style="padding-left: 2em;">New APIs</td></tr>
-	<tr><td style="padding-left: 2em;">Runtime Improvements</td></tr>
-	<tr><td style="padding-left: 2em;">Better Tooling</td></tr>
-	<tr><td>...</td></tr>
-</table>
-<!-- needed so the slide has the same height
-     as the other summary title/toc slides -->
-<p></p></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/java-25-no-lts-aebee719.webp" alt="java 25 no lts"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=x6-kyQCYhNo">Java 25 is ALSO no LTS Version</a></p></div></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/rt25-upgrade-2625deb6.webp" alt="rt25 upgrade"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=9azNjz7s1Ck">How to Upgrade to Java 25</a></p></div></div></section></section>
-<section><section id="_java_27_2"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 22 to 25</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Language Features</td></tr> <tr><td style="padding-left: 2em;">New APIs</td></tr> <tr><td style="padding-left: 2em;">Runtime Improvements</td></tr> <tr><td style="padding-left: 2em;">Better Tooling</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_flexible_constructor_bodies"><h2>Flexible Constructor Bodies</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">class ThreePartName extends Name {
-	private final String middle;
-
-	ThreePartName(String full) {
-		// split "first middle last" on space
-		var names = full.split(" ");
-		// assign fields before `super`
-		this.middle = names[1];
-		// call `Name(String first, String last)`
-		super(names[0], names[2]);
-	}
-}</code></pre></div></div></div></section><section id="_unnamed_patterns"><h2>Unnamed patterns</h2><div class="slide-content"><div class="paragraph"><p>Use <code>_</code> to mark a (pattern) variable as unused, e.g.:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">BiConsumer&lt;String, Double&gt; = (s, _) -&gt; // use `s`
-
-Object obj = // ...
-if (obj instanceof User(var name, _))
-	// use `name`
-
-switch (obj) {
-	case User _ -&gt; userCount++;
-	case Admin _ -&gt; adminCount++;
-}</code></pre></div></div></div></section><section id="_module_imports"><h2>Module Imports</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">import module $mod;</code></pre></div></div>
-<div class="ulist"><ul><li><p>imports public API of <code>$mod</code></p></li><li><p>your code does not need to be in a module</p></li></ul></div></div></section><section id="_simplified_main"><h2>Simplified Main</h2><div class="slide-content"><div class="paragraph"><p>Get started quicker:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">// entire source file
-// implicit `import module java.base`
-void main() {
-    var name = IO.readln("Please enter your name: ");
-    IO.println("Nice to meet you, " + name);
-}</code></pre></div></div>
-<div class="paragraph"><p>(Execute with: <code>java Main.java</code>)</p></div></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/rt25-language-0db3ae3c.webp" alt="rt25 language"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=X0-TGhktFnE">All New Java Language Features Since Java 21</a></p></div></div></section></section>
-<section><section id="_java_27_3"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 22 to 25</td></tr> <tr><td style="padding-left: 2em;">Language Features</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">New APIs</td></tr> <tr><td style="padding-left: 2em;">Runtime Improvements</td></tr> <tr><td style="padding-left: 2em;">Better Tooling</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_stream_gatherers"><h2>Stream Gatherers</h2><div class="slide-content"><div class="paragraph"><p>Create custom stream operations:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">Stream.of("A", "C", "F", "B", "S")
-	.gather(groups(2))
-	.forEach(IO::println);
-
-// [A, C]
-// [F, B]
-// [S]</code></pre></div></div></div></section><section id="_scoped_values"><h2>Scoped Values</h2><div class="slide-content"><div class="paragraph"><p>Simpler, more scalable, one-way alternative to <code>ThreadLocal</code>:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">static final ScopedValue&lt;Integer&gt; ANSWER =
-	ScopedValue.newInstance();
-
-void main() {
-	ScopedValue //      ⬐ VALUE
-		.where(ANSWER, 42)
-		//  |&lt;---------- SCOPE -----------&gt;|
-		.run(() -&gt; IO.println(ANSWER.get())); // "42"
-
-	// OUT OF SCOPE
-	ANSWER.get(); // ⚡️ NoSuchElementException
-}</code></pre></div></div></div></section><section id="_foreign_memory_api"><h2>Foreign-memory API</h2><div class="slide-content"><div class="paragraph"><p>Interact with off-heap memory:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">// create `Arena` to manage off-heap memory lifetime
-try (Arena offHeap = Arena.ofConfined()) {
-	// [allocate off-heap memory to store pointers]
-	// [do something with off-heap data]
-	// [copy data back to heap]
-} // off-heap memory is deallocated here</code></pre></div></div></div></section><section id="_foreign_function_api"><h2>Foreign-function API</h2><div class="slide-content"><div class="paragraph"><p>Interact with native libraries:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">// find foreign function on the C library path
-Linker linker = Linker.nativeLinker();
-SymbolLookup stdlib = linker.defaultLookup();
-MethodHandle radixSort = linker
-	.downcallHandle(stdlib.find("radixsort"), ...);</code></pre></div></div></div></section><section id="_class_file_api"><h2>Class-file API</h2><div class="slide-content"><div class="paragraph"><p>A modern, on-board bytecode manipulation API:</p></div>
-<div class="ulist"><ul><li><p>allows frameworks and libraries<br>
-to drop dependency on ASM et al.</p></li><li><p>removes a big reason for:</p></li></ul></div>
-<div class="quoteblock"><blockquote><div class="paragraph"><p><s>Update all dependencies before updating the JDK.</s></p></div></blockquote></div></div></section><section id="_smaller_api_additions"><h2>Smaller API Additions</h2><div class="slide-content"><div class="ulist"><ul><li><p><code>Console</code>: <code>Locale</code> overloads for<br>
-<code>format</code>, <code>printf</code>, <code>readLine</code>, <code>readPassword</code></p></li><li><p><code>Console</code>: <code>isTerminal</code></p></li><li><p><code>Reader</code>: <code>readLines</code>, <code>readAllAsString</code></p></li><li><p><code>Math</code>, <code>StrictMath</code>: more exact overloads,<br>
-e.g. <code>unsignedMultiplyExact(int, int)</code></p></li><li><p><code>Instant</code>: <code>until(Instant)</code></p></li><li><p><code>ForkJoinPool</code>: <code>schedule&#8230;&#8203;</code> and more</p></li><li><p><code>BodyHandlers</code>, <code>BodySubscribers</code>: <code>limiting</code></p></li></ul></div></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/rt25-apis-441af776.jpg" alt="rt25 apis"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=VCaDlCZJydI">All API Additions From Java 21 to 25</a></p></div></div></section></section>
-<section><section id="_java_27_4"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 22 to 25</td></tr> <tr><td style="padding-left: 2em;">Language Features</td></tr> <tr><td style="padding-left: 2em;">New APIs</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Runtime Improvements</td></tr> <tr><td style="padding-left: 2em;">Better Tooling</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_multi_file_execution"><h2>Multi-File Execution</h2><div class="slide-content"><div class="paragraph"><p>Small programs can expand:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code>MyFirstJava
- ├─ Main.java
- ├─ Helper.java
- └─ Lib
-     └─ library.jar</code></pre></div></div>
-<div class="paragraph"><p>Run with:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code>java -cp 'Lib/*' Main.java</code></pre></div></div></div></section><section id="_aot_computation"><h2>AOT computation</h2><div class="slide-content"><div class="paragraph"><p>Reduce your applications' startup and warmup times<br>
-with ahead-of-time computation:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-sh" data-lang="sh"># training run (⇝ AOTCache)
-$ java -XX:AOTCacheOutput=app.aot
-       -cp app.jar com.example.App ...
-# production run (AOTCache ⇝ performance)
-$ java -XX:AOTCache=app.aot
-       -cp app.jar com.example.App ...</code></pre></div></div></div></section><section data-background-color="#011f2a" data-background-image="../_images/leyden-speedup-1322fbb7.jpg" data-background-size="contain" data-state="empty"></section><section id="_compact_object_headers"><h2>Compact object headers</h2><div class="slide-content"><div class="paragraph"><p>Reduce object headers from (usually) 12 bytes to 8 bytes:</p></div>
-<div class="listingblock"><div class="content"><pre class="highlight"><code>-XX:+UseCompactObjectHeaders</code></pre></div></div>
-<div class="ulist"><ul><li><p>reduces heap size by 5-30%</p></li><li><p>can reduce garbage collections</p></li><li><p>can improve <em>or deteriorate</em><br>
-overall performance</p></li></ul></div>
-<div class="paragraph"><p>Report observations to <a href="https://mail.openjdk.org/mailman/listinfo/hotspot-dev">hotspot-dev</a>.</p></div></div></section><section id="_generational_zgc"><h2>Generational ZGC</h2><div class="slide-content"><div class="imageblock diagram"><img src="../_images/netflix-genzgc-gc-pause-49d71111.webp" alt="netflix genzgc gc pause"></div></div></section><section id="_less_virtual_thread_pinning"><h2>Less virtual thread pinning</h2><div class="slide-content"><div class="paragraph"><p>Virtual threads:</p></div>
-<div class="ulist"><ul><li><p>execute on a platform thread</p></li><li><p>usually unmount from PT when waiting</p></li><li><p>pinning prevents that</p></li><li><p>caused by native calls, class initialization, and<br>
-<s>object monitors (e.g. <code class="hljs java"><span class="hljs-keyword">synchronized</span></code>)</s></p></li></ul></div>
-<div class="paragraph"><p>Object monitors were reimplemented.</p></div>
-<div class="paragraph"><p>⇝ No more pinning for <code>synchronized</code>.</p></div></div></section><section id="_performance_improvements"><h2>Performance improvements</h2><div class="slide-content"><div class="paragraph"><p>Every Java release improves performance, e.g.:</p></div>
-<div class="ulist"><ul><li><p>+10%/+5% critical/max jOPS in SPECjbb 2015</p></li><li><p>+70-75% requests/s on Helidon</p></li></ul></div>
-<div class="paragraph"><p>(JDK 25 vs 21)</p></div></div></section><section id="_security_enhancements"><h2>Security enhancements</h2><div class="slide-content"><div class="paragraph"><p>Many enhancements between Java 21 and 25:</p></div>
-<div class="ulist"><ul><li><p>improved security configurations<br>
-(<a href="https://bugs.openjdk.org/browse/JDK-8051959">JDK-8051959</a>, <a href="https://bugs.openjdk.org/browse/JDK-8281658">JDK-8281658</a>, <a href="https://bugs.openjdk.org/browse/JDK-8311596">JDK-8311596</a>, <a href="https://inside.java/2024/12/10/quality-heads-up/">file inclusion</a>)</p></li><li><p>quantum-resistant cryptography<br>
-(<a href="https://openjdk.org/jeps/486">JEP 486</a>, <a href="https://openjdk.org/jeps/496">JEP 496</a>, <a href="https://openjdk.org/jeps/497">JEP 497</a>, <a href="https://openjdk.org/jeps/510">JEP 510</a>)</p></li><li><p>various improvements in cryptographic algorithms</p></li></ul></div></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/rt25-security-ca0e2cee.webp" alt="rt25 security"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=xeOuEqorY8g">How to Handle Security Changes in Java 25</a></p></div></div></section></section>
-<section><section id="_java_27_5"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 22 to 25</td></tr> <tr><td style="padding-left: 2em;">Language Features</td></tr> <tr><td style="padding-left: 2em;">New APIs</td></tr> <tr><td style="padding-left: 2em;">Runtime Improvements</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Better Tooling</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_jfr_improvements"><h2>JFR improvements</h2><div class="slide-content"><div class="paragraph"><p>JDK Flight Recorder got better:</p></div>
-<div class="ulist"><ul><li><p>cooperative sampling (<a href="https://openjdk.org/jeps/518">JEP 518</a>)</p></li><li><p>method timing &amp; tracing (<a href="https://openjdk.org/jeps/520">JEP 520</a>)</p></li><li><p>CPU-time profiling (<a href="https://openjdk.org/jeps/509">JEP 509</a>, experimental)</p></li></ul></div></div></section><section><div class="slide-content"><div class="imageblock"><img src="../_images/rt25-performance-e52ea267.webp" alt="rt25 performance"></div>
-<div class="paragraph"><p>🎥 <a href="https://www.youtube.com/watch?v=renTMvh51iM">Java 21 ⮕ 25: Performance and Runtime Enhancement</a></p></div></div></section><section id="_markdown_in_javadoc"><h2>Markdown in Javadoc</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">/// Returns `true` if, and only if,
-/// [#length()] is `0`.
-///
-/// @return `true` if [#length()] is `0`,
-//          otherwise `false`
-/// @since 1.6
-@Override
-public boolean isEmpty() { /* ... */ }</code></pre></div></div></div></section><section id="_more"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Specifically:</p></div>
-<div class="ulist"><ul><li><p>🎥 <a href="https://www.youtube.com/playlist?list=PLX8CzqL3ArzXJ2_0FIGleUisXuUm4AESE">Road to 25</a></p></li></ul></div>
-<div class="paragraph"><p>Generally:</p></div>
-<div class="ulist"><ul><li><p>📝 <a href="https://dev.java/">dev.java</a></p></li><li><p>📝 <a href="https://inside.java/">inside.java</a></p></li><li><p>📝 <a href="https://openjdk.org/jeps/0">JEP list</a></p></li><li><p>🎥 <a href="https://youtube.com/java">youtube.com/java</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_6"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 22 to 25</td></tr> <tr class="toc-current"><td>Java 26</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">HTTP/3</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Java 27</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_http_client"><h2>HTTP client</h2><div class="slide-content"><div class="paragraph"><p>Java&#8217;s HTTP API:</p></div>
+<section><section id="_java_26_28"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 26</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">HTTP/3</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Java 27</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_http_client"><h2>HTTP client</h2><div class="slide-content"><div class="paragraph"><p>Java&#8217;s HTTP API:</p></div>
 <div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">HttpClient client = HttpClient.newBuilder()
 	.version(HTTP_2)
 	.build();
@@ -615,10 +492,10 @@ HttpRequest request = HttpRequest.newBuilder()
 ⇝ keep using what replies first</p></li><li><p>start with /3<br>
 ⇝ on timeout, request with /2</p></li><li><p>insist on /3<br>
 ⇝ otherwise fail</p></li></ol></div>
-<div class="paragraph"><p>Check JEP or documentation for details.</p></div></div></section><section id="_more_2"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Final in JDK 26.</p></div>
+<div class="paragraph"><p>Check JEP or documentation for details.</p></div></div></section><section id="_more"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Final in JDK 26.</p></div>
 <div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/517">JEP 517</a>: HTTP/3 for the HTTP Client API</p></li><li><p>🎧 <a href="https://inside.java/2026/02/26/podcast-048/">HTTP/3 in Java 26 - Inside Java Podcast 48</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_7"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 22 to 25</td></tr> <tr class="toc-current"><td>Java 26</td></tr> <tr><td style="padding-left: 2em;">HTTP/3</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Java 27</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_rest_of_java_26"><h2>Rest of Java 26</h2><div class="slide-content"><div class="ulist"><ul><li><p>AOT caching with any GC - <a href="https://openjdk.org/jeps/516">JEP 516</a></p></li><li><p>improved G1 throughput - <a href="https://openjdk.org/jeps/522">JEP 522</a></p></li><li><p><code>final</code> becomes more final  - <a href="https://openjdk.org/jeps/500">JEP 500</a></p></li><li><p>removal of the Applet API - <a href="https://openjdk.org/jeps/504">JEP 504</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_8"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_object_information"><h2>Object information</h2><div class="slide-content"><div class="paragraph"><p>Runtime needs to track information per object:</p></div>
+<section><section id="_java_26_28_2"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr class="toc-current"><td>Java 26</td></tr> <tr><td style="padding-left: 2em;">HTTP/3</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Java 27</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_rest_of_java_26"><h2>Rest of Java 26</h2><div class="slide-content"><div class="ulist"><ul><li><p>AOT caching with any GC - <a href="https://openjdk.org/jeps/516">JEP 516</a></p></li><li><p>improved G1 throughput - <a href="https://openjdk.org/jeps/522">JEP 522</a></p></li><li><p><code>final</code> becomes more final  - <a href="https://openjdk.org/jeps/500">JEP 500</a></p></li><li><p>removal of the Applet API - <a href="https://openjdk.org/jeps/504">JEP 504</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_3"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 26</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_object_information"><h2>Object information</h2><div class="slide-content"><div class="paragraph"><p>Runtime needs to track information per object:</p></div>
 <div class="ulist"><ul><li><p><strong>garbage collection</strong>: forwarding pointers and object ages</p></li><li><p><strong>type system</strong>: object&#8217;s class</p></li><li><p><strong>locking</strong>: unlocked, light-weight, or heavy-weight locks</p></li><li><p><strong>hashing</strong>: identity hash code, once computed</p></li></ul></div>
 <div class="paragraph"><p>This is stored in the <em>object header</em>.</p></div></div></section><section id="_object_header"><h2>Object header</h2><div class="slide-content"><div class="paragraph"><p>On 64bit hardware:</p></div>
 <div class="listingblock"><div class="content"><pre class="highlight"><code>95-64 .........................HHHHHHH
@@ -640,53 +517,54 @@ for the complexities I (didn&#8217;t) mention.</p></div>
 <div class="paragraph"><p>Configure with flag:</p></div>
 <div class="listingblock"><div class="content"><pre class="highlight"><code class="language-sh" data-lang="sh"># disable on JDK 27
 -XX:-UseCompactObjectHeaders</code></pre></div></div></div></section><section id="_note"><h2>Note</h2><div class="slide-content"><div class="paragraph"><p>Interaction with other features:</p></div>
-<div class="ulist"><ul><li><p>compressed class pointers must be enabled (default)</p></li><li><p>stack locking must be disabled (default)</p></li></ul></div></div></section><section id="_more_3"><h2>More</h2><div class="slide-content"><div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/450">JEP 450</a>: Compact Object Headers (Experimental) ❗️ ㉔</p></li><li><p>📝 <a href="https://openjdk.org/jeps/519">JEP 519</a>: Compact Object Headers ㉕</p></li><li><p>📝 <a href="https://openjdk.org/jeps/534">JEP 534</a>: Compact Object Headers by Default ㉗</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=r2G4ed2E4QY">Save 10-20% Memory With Compact Headers</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_9"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Lazy Constants</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_laziness"><h2>Laziness</h2><div class="slide-content"><div class="paragraph"><p>Deferring computation is interesting&#8230;&#8203;</p></div>
-<div class="ulist"><ul><li><p>if it takes long</p></li><li><p>if later execution creates better results</p></li><li><p>if we may not need to do it</p></li></ul></div>
-<div class="paragraph"><p>But has tradeoffs:</p></div>
-<div class="ulist"><ul><li><p>more complexity</p></li><li><p>increased tail-end latency</p></li></ul></div>
-<div class="paragraph"><p>Java and our programs are lazy in many regards.</p></div></div></section><section id="_laziness_in_java"><h2>Laziness in Java</h2><div class="slide-content"><div class="paragraph"><p>Program infrastructure is built on fields.</p></div>
-<div class="paragraph"><p>Lazy field initialization:</p></div>
-<div class="ulist"><ul><li><p>is harder to get right</p></li><li><p>prevents <code>final</code>:</p><div class="ulist"><ul><li><p>less maintainable</p></li><li><p>no constant folding</p></li></ul></div></li></ul></div></div></section><section id="_double_checked_locking"><h2>Double-checked Locking</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">private volatile LoginService login;
-
-private LoginService getLogin() {
-	var login = this.login;
-	if (login == null) {
-		synchronized (this) {
-			login = this.login;
-			if (login == null)
-				this.login = login =
-					LoginService.initialize();
-		}
-	}
-	return login;
-}</code></pre></div></div></div></section><section id="_lazy_constants"><h2>Lazy constants</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">public class UserController {
-
-	private final LazyConstant&lt;LoginService&gt; login;
-
-	public UserController() {
-		this.login = LazyConstant
-			.of(LoginService::initialize);
-		// using `login` later...
-		IO.println(login.get());
-	}
-
-}</code></pre></div></div></div></section><section id="_properties"><h2>Properties</h2><div class="slide-content"><div class="paragraph"><p>Lazy constants:</p></div>
-<div class="ulist"><ul><li><p>are easy to use</p></li><li><p>are truly final<br>
-⇝ allow constant folding</p></li></ul></div>
-<div class="paragraph"><p>Best of both worlds.</p></div></div></section><section id="_behavior"><h2>Behavior</h2><div class="slide-content"><div class="paragraph"><p>Details:</p></div>
-<div class="ulist"><ul><li><p>initializer executes at most once</p></li><li><p>no cancellation/timeout</p></li><li><p><code>equals</code> compares <code>LazyConstant</code> identity</p></li></ul></div>
-<div class="paragraph"><p>Error cases:</p></div>
-<div class="ulist"><ul><li><p>rejects <code>null</code> and cycles</p></li><li><p>if initializer fails, each <code>get</code> throws</p></li></ul></div>
-<div class="paragraph"><p>All errors surface as<br>
-<code>NoSuchElementException</code> (with cause).</p></div></div></section><section id="_lazy_collections"><h2>Lazy collections</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var list = List.ofLazy(2, index -&gt; "" + index);
-var map = Map.ofLazy(Set.of(0, 1), key -&gt; "" + key);
-var set = Set.ofLazy(Set.of(0, 1), this::isInSet);</code></pre></div></div></div></section><section id="_lazy_collections_2"><h2>Lazy collections</h2><div class="slide-content"><div class="paragraph"><p>Details:</p></div>
-<div class="ulist"><ul><li><p>initializer executes at most once <em>per element</em></p></li><li><p>collections are unmodifiable</p></li><li><p><code>equals</code> evaluates all elements<br>
-(<code>Collection</code> requires this)</p></li></ul></div>
-<div class="paragraph"><p>Error cases like before.</p></div></div></section><section id="_more_4"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Third preview in JDK 27.</p></div>
-<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/531">JEP 531</a>: Lazy Constants</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=BZlXZyXA4jY">LazyConstants in JDK 26</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_10"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_unstructured_concurrency"><h2>Unstructured concurrency</h2><div class="slide-content"><div class="paragraph"><p>Common way to organize concurrency:</p></div>
+<div class="ulist"><ul><li><p>compressed class pointers must be enabled (default)</p></li><li><p>stack locking must be disabled (default)</p></li></ul></div></div></section><section id="_more_2"><h2>More</h2><div class="slide-content"><div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/450">JEP 450</a>: Compact Object Headers (Experimental) ❗️ ㉔</p></li><li><p>📝 <a href="https://openjdk.org/jeps/519">JEP 519</a>: Compact Object Headers ㉕</p></li><li><p>📝 <a href="https://openjdk.org/jeps/534">JEP 534</a>: Compact Object Headers by Default ㉗</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=r2G4ed2E4QY">Save 10-20% Memory With Compact Headers</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_4"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 26</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_rest_of_java_27"><h2>Rest of Java 27</h2><div class="slide-content"><div class="ulist"><ul><li><p>G1 becomes true default GC - <a href="https://openjdk.org/jeps/523">JEP 523</a></p></li><li><p>PQC for TLS 1.3 - <a href="https://openjdk.org/jeps/527">JEP 527</a></p></li><li><p>JFR data redaction - <a href="https://openjdk.org/jeps/536">JEP 536</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_5"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 26</td></tr> <tr><td>Java 27</td></tr> <tr class="toc-current"><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_cleaning_house"><h2>Cleaning house</h2><div class="slide-content"><div class="paragraph"><p>Already removed:</p></div>
+<div class="ulist"><ul><li><p>macOS/x64 port ㉘ (<a href="https://openjdk.org/jeps/541">JEP 541</a>)</p></li><li><p>applet API ㉖ (<a href="https://openjdk.org/jeps/504">JEP 504</a>)</p></li><li><p>32-bit x86 ports ㉕ (<a href="https://openjdk.org/jeps/503">JEP 503</a>)</p></li><li><p>security manager ㉔ (<a href="https://openjdk.org/jeps/486">JEP 486</a>)</p></li><li><p>biased locking ⑱ (<a href="https://openjdk.org/jeps/374">JEP 374</a>, <a href="https://bugs.openjdk.org/browse/JDK-8256425">JDK-8256425</a>)</p></li><li><p>RMI activation ⑰ (<a href="https://openjdk.org/jeps/407">JEP 407</a>)</p></li><li><p>Nashorn ⑮ (<a href="https://openjdk.org/jeps/372">JEP 372</a>)</p></li><li><p>concurrent mark sweep GC ⑭ (<a href="https://openjdk.org/jeps/363">JEP 363</a>)</p></li></ul></div></div></section><section id="_security_manager"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What it was:</p></div>
+<div class="ulist"><ul><li><p>a system of checks and permissions</p></li><li><p>intended to safeguard security-relevant<br>
+code sections</p></li><li><p>embodied by <code>SecurityManager</code></p></li></ul></div></div></section><section id="_security_manager_2"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>barely used but maintenance-intensive</p></li><li><p>disallowed by default since JDK 18</p></li><li><p>removed in JDK 24</p><div class="ulist"><ul><li><p>command-line flags cause errors</p></li><li><p><code>SecurityManager</code> still exists</p></li><li><p>calls are "no-ops" (where possible)<br>
+or "no" (otherwise)</p></li></ul></div></li></ul></div></div></section><section id="_security_manager_3"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>observe your app with security manager disabled<br>
+(<code>java.security.manager=disallow</code> on JDK 12+)</p></li><li><p>if used, move away from it</p></li></ul></div></div></section><section id="_cleaning_house_2"><h2>Cleaning house</h2><div class="slide-content"><div class="paragraph"><p>Deprecated (for removal)</p></div>
+<div class="ulist"><ul><li><p>finalization ⑱ (<a href="https://openjdk.org/jeps/421">JEP 421</a>)</p></li></ul></div></div></section><section id="_finalization"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
+<div class="ulist"><ul><li><p><code>finalize()</code> methods</p></li><li><p>a JLS/GC machinery for them</p></li></ul></div></div></section><section id="_finalization_2"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>causes GC overhead and better alternatives exist</p></li><li><p>you can disable it with <code>--finalization=disabled</code></p></li><li><p>in a future release, <code>disabled</code> will be the default</p></li><li><p>in a later release, finalization will be removed</p></li></ul></div></div></section><section id="_finalization_3"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>search for <code>finalize()</code> in your code and<br>
+replace with <code>try</code>-with-resources or <code>Cleaner</code> API</p></li><li><p>search for <code>finalize()</code> in your dependencies and<br>
+help remove them</p></li><li><p>run your app with <code>--finalization=disabled</code> and<br>
+closely monitor resource behavior (e.g. file handles)</p></li></ul></div></div></section><section id="_integrity_by_default"><h2>Integrity by Default</h2><div class="slide-content"><div class="paragraph"><p>Deprecated (for removal):</p></div>
+<div class="ulist"><ul><li><p>memory access via <code>Unsafe</code> ㉔ (<a href="https://openjdk.org/jeps/498">JEP 498</a>)</p></li></ul></div>
+<div class="paragraph"><p>Disallow by default:</p></div>
+<div class="ulist"><ul><li><p>mutating final fields ㉖ (<a href="https://openjdk.org/jeps/500">JEP 500</a>)</p></li><li><p>JNI ㉔ (<a href="https://openjdk.org/jeps/472">JEP 472</a>)</p></li><li><p>dynamic agents ㉑ (<a href="https://openjdk.org/jeps/451">JEP 451</a>)</p></li></ul></div></div></section><section id="_unsafe_memory_access"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
+<div class="ulist"><ul><li><p>methods on <code>sun.misc.Unsafe</code></p></li><li><p>allow direct memory access</p></li></ul></div></div></section><section id="_unsafe_memory_access_2"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>superseeded by<br>
+VarHandles (<a href="https://openjdk.org/jeps/193">JEP 193</a>)
+and FFM (<a href="https://openjdk.org/jeps/454">JEP 454</a>)</p></li><li><p>will be phased out:</p><div class="olist arabic"><ol class="arabic"><li><p>deprecation and compile-time warning ㉓</p></li><li><p>run-time warning ㉔</p></li><li><p>exception on invocation</p></li><li><p>methods removed</p></li></ol></div></li></ul></div></div></section><section id="_unsafe_memory_access_3"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>find with <code>--sun-misc-unsafe-memory-access</code>:</p><div class="ulist"><ul><li><p><code>warn</code>: issue run-time warnings ㉔</p></li><li><p><code>debug</code>: same with more info</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div></li><li><p>report and help fix!</p></li></ul></div></div></section><section id="_final_field_mutation"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
+<div class="ulist"><ul><li><p>parts of the reflecion API (⇝ <code>setAccessible</code>)</p></li><li><p>can change values of most final fields</p></li></ul></div></div></section><section id="_final_field_mutation_2"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>causes issues for:</p><div class="ulist"><ul><li><p>correctness (any code can change any field)</p></li><li><p>performance (e.g. constant folding)</p></li></ul></div></li><li><p>remains intact but app owner should opt in</p></li><li><p>Java 26 issues warnings on final field muation,<br>
+except where explicitly enabled</p></li><li><p>a future version will disallow it where not enabled</p></li></ul></div></div></section><section id="_final_field_mutation_3"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>use <code>--enable-final-field-mutation</code> to allow<br>
+specified modules to mutate final fields</p></li><li><p>use <code>--illegal-final-field-mutation</code> for other code</p></li></ul></div></div></section><section id="_final_field_mutation_4"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>Three options for illegal mutation:</p></div>
+<div class="ulist"><ul><li><p><code>allow</code>: allow without warning</p></li><li><p><code>warn</code>: issue run-time warnings ㉖</p></li><li><p><code>debug</code>: same with more info</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div>
+<div class="paragraph"><p>In a future release, <code>deny</code> will become the only mode.</p></div>
+<div class="paragraph"><p>Prepare now by enabling mutation where necessary<br>
+plus <code>--illegal-final-field-mutation=deny</code>.</p></div></div></section><section id="_jni"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
+<div class="ulist"><ul><li><p>machinery that allows Java programs<br>
+to interact with native libraries</p></li></ul></div></div></section><section id="_jni_2"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>native code can undermine Java&#8217;s integrity</p></li><li><p>remains intact but app owner should opt in</p></li></ul></div></div></section><section id="_jni_3"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>use <code>--enable-native-access</code> to allow<br>
+access to restricted JNI/FFM methods</p></li><li><p>use <code>--illegal-native-access</code> for other code</p></li></ul></div></div></section><section id="_jni_4"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>Three options for illegal native access:</p></div>
+<div class="ulist"><ul><li><p><code>allow</code>: allow without warning</p></li><li><p><code>warn</code>: issue run-time warnings ㉔</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div>
+<div class="paragraph"><p>In a future release, <code>deny</code> will become the only mode.</p></div>
+<div class="paragraph"><p>Prepare now by enabling native access where necessary<br>
+plus <code>--illegal-native-access=deny</code>.</p></div></div></section><section id="_agents"><h2>Agents</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
+<div class="ulist"><ul><li><p>a component that transforms byte code</p></li><li><p>uses <code>java.lang.instrument</code> or JVM TI</p></li><li><p>launches with JVM or attaches later ("dynamic")</p></li></ul></div></div></section><section id="_dynamic_agents"><h2>Dynamic agents</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
+<div class="ulist"><ul><li><p>remains intact but app owner should opt in</p></li><li><p>nothing changed yet</p></li><li><p>in a future release, dynamic attach will be<br>
+disabled by default</p></li><li><p>enable with <code>-XX:+EnableDynamicAgentLoading</code></p></li></ul></div></div></section><section id="_dynamic_agents_2"><h2>Dynamic agents</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
+<div class="ulist"><ul><li><p>run your app with <code>-XX:-EnableDynamicAgentLoading</code></p></li><li><p>observe closely</p></li><li><p>investigate necessity of dynamic agents</p></li></ul></div></div></section><section id="_more_3"><h2>More</h2><div class="slide-content"><div class="ulist"><ul><li><p>📝 all the aforementioned JEPs</p></li><li><p>📝 <a href="https://openjdk.org/jeps/8305968">JEP draft: Integrity by Default</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=ucdzGd-f8as">Why Is Integrity by Default So Important?</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=3HnH6G_zcP0">Future Java - Prepare Your Codebase Now!</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=5jIkRqBuSBs">How to Upgrade to Java 21</a> and <a href="https://www.youtube.com/watch?v=9azNjz7s1Ck">Java 25</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_6"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_unstructured_concurrency"><h2>Unstructured concurrency</h2><div class="slide-content"><div class="paragraph"><p>Common way to organize concurrency:</p></div>
 <div class="ulist"><ul><li><p>have long-running <code>ExecutorService</code> instances</p></li><li><p>submit new tasks wherever necessary</p></li><li><p>enqueue follow-up computations wherever convenient</p></li><li><p>wait for results wherever needed</p></li></ul></div>
 <div class="paragraph"><p>Concurrency is "all over the place".</p></div></div></section><section id="_unstructured_concurrency_2"><h2>Unstructured concurrency</h2><div class="slide-content"><div class="paragraph"><p>Makes it more difficult to:</p></div>
 <div class="ulist"><ul><li><p>express/identify relationships between threads</p></li><li><p>organize overarching result/error handling</p></li><li><p>analyze control flow</p></li><li><p>debug issues that span multiple threads</p></li></ul></div></div></section><section id="_structured_programming"><h2>Structured programming</h2><div class="slide-content"><div class="paragraph"><p>We have seen this before with GOTOs.</p></div>
@@ -708,7 +586,7 @@ try (var scope = StructuredTaskScope.open()) {
 	return a.get() + b.get();
 } catch (FailedException ex) {
 	// TODO: handle task errors
-} // waits until all tasks/threads complete</code></pre></div></div></div></section><section id="_properties_2"><h2>Properties</h2><div class="slide-content"><div class="paragraph"><p>Threads are short-lived:</p></div>
+} // waits until all tasks/threads complete</code></pre></div></div></div></section><section id="_properties"><h2>Properties</h2><div class="slide-content"><div class="paragraph"><p>Threads are short-lived:</p></div>
 <div class="ulist"><ul><li><p>start when task begins</p></li><li><p>end on completion</p></li></ul></div>
 <div class="paragraph"><p>⇝ Establishes parent-child/sibling relationships<br>
   and logical grouping of tasks/threads.</p></div></div></section><section id="_benefits"><h2>Benefits</h2><div class="slide-content"><div class="paragraph"><p>Structured concurrency:</p></div>
@@ -777,9 +655,9 @@ try (StructuredTaskScope&lt;String, String, IOEx&gt; scope =
 <div class="ulist"><ul><li><p>all child threads get interrupted</p></li><li><p><code>join</code> returns or throws</p></li></ul></div>
 <div class="paragraph"><p>But <code>StructuredTaskScope.close()</code> waits<br>
 until all child threads complete.</p></div>
-<div class="paragraph"><p>⇝ Handle <code>InterruptedException</code> properly!</p></div></div></section><section id="_more_5"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Seventh preview in JDK 27.</p></div>
-<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/533">JEP 533</a>: Structured Concurrency</p></li><li><p>📝 <a href="https://www.250bpm.com/p/structured-concurrency">Structured Concurrency</a></p></li><li><p>📝 <a href="https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/">Notes on structured concurrency [&#8230;&#8203;]</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=vLJDPmXufQw">Structured Concurrency Revamp in Java 25</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_11"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_pem_texts"><h2>PEM texts</h2><div class="slide-content"><div class="paragraph"><p>Representations of cryptographic objects<br>
+<div class="paragraph"><p>⇝ Handle <code>InterruptedException</code> properly!</p></div></div></section><section id="_more_4"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Final in JDK 28.</p></div>
+<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/525">JEP 525</a>: Structured Concurrency</p></li><li><p>📝 <a href="https://www.250bpm.com/p/structured-concurrency">Structured Concurrency</a></p></li><li><p>📝 <a href="https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/">Notes on structured concurrency [&#8230;&#8203;]</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=vLJDPmXufQw">Structured Concurrency Revamp in Java 25</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_7"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_pem_texts"><h2>PEM texts</h2><div class="slide-content"><div class="paragraph"><p>Representations of cryptographic objects<br>
 (keys, certificates, certificate revocation lists):</p></div>
 <div class="listingblock"><div class="content"><pre class="highlight"><code>-----BEGIN PUBLIC KEY-----
 MFkwEwYHKoZIzj0CAQYIKoZIzj
@@ -824,62 +702,182 @@ String pem = encoder
 BinaryEncodable decoded = decoder
 	.withDecryption(pass)
 	.decode(pem);</code></pre></div></div>
-<div class="paragraph"><p>(Custom parameters/providers can be configured.)</p></div></div></section><section id="_more_6"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Third preview in JDK 27.</p></div>
-<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/538">JEP 538</a>: PEM Encodings of Cryptographic Objects</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=hqvMn2SwKiI">Java 25 Encodes PEM</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_12"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 27</td></tr> <tr><td style="padding-left: 2em;">Compact Object Headers</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> <tr><td>&#8230;&#8203;</td></tr> </table> </p></div></div></section><section id="_rest_of_java_27"><h2>Rest of Java 27</h2><div class="slide-content"><div class="ulist"><ul><li><p>G1 becomes true default GC - <a href="https://openjdk.org/jeps/523">JEP 523</a></p></li><li><p>PQC for TLS 1.3 - <a href="https://openjdk.org/jeps/527">JEP 527</a></p></li><li><p>JFR data redaction - <a href="https://openjdk.org/jeps/536">JEP 536</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_13"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 22 to 25</td></tr> <tr><td>Java 26</td></tr> <tr><td>Java 27</td></tr> <tr class="toc-current"><td>Deprecations & Removals</td></tr> <tr><td>Java 28</td></tr> </table> </p></div></div></section><section id="_cleaning_house"><h2>Cleaning house</h2><div class="slide-content"><div class="paragraph"><p>Already removed:</p></div>
-<div class="ulist"><ul><li><p>macOS/x64 port ㉘ (<a href="https://openjdk.org/jeps/541">JEP 541</a>)</p></li><li><p>applet API ㉖ (<a href="https://openjdk.org/jeps/504">JEP 504</a>)</p></li><li><p>32-bit x86 ports ㉕ (<a href="https://openjdk.org/jeps/503">JEP 503</a>)</p></li><li><p>security manager ㉔ (<a href="https://openjdk.org/jeps/486">JEP 486</a>)</p></li><li><p>biased locking ⑱ (<a href="https://openjdk.org/jeps/374">JEP 374</a>, <a href="https://bugs.openjdk.org/browse/JDK-8256425">JDK-8256425</a>)</p></li><li><p>RMI activation ⑰ (<a href="https://openjdk.org/jeps/407">JEP 407</a>)</p></li><li><p>Nashorn ⑮ (<a href="https://openjdk.org/jeps/372">JEP 372</a>)</p></li><li><p>concurrent mark sweep GC ⑭ (<a href="https://openjdk.org/jeps/363">JEP 363</a>)</p></li></ul></div></div></section><section id="_security_manager"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What it was:</p></div>
-<div class="ulist"><ul><li><p>a system of checks and permissions</p></li><li><p>intended to safeguard security-relevant<br>
-code sections</p></li><li><p>embodied by <code>SecurityManager</code></p></li></ul></div></div></section><section id="_security_manager_2"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>barely used but maintenance-intensive</p></li><li><p>disallowed by default since JDK 18</p></li><li><p>removed in JDK 24</p><div class="ulist"><ul><li><p>command-line flags cause errors</p></li><li><p><code>SecurityManager</code> still exists</p></li><li><p>calls are "no-ops" (where possible)<br>
-or "no" (otherwise)</p></li></ul></div></li></ul></div></div></section><section id="_security_manager_3"><h2>Security Manager</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>observe your app with security manager disabled<br>
-(<code>java.security.manager=disallow</code> on JDK 12+)</p></li><li><p>if used, move away from it</p></li></ul></div></div></section><section id="_cleaning_house_2"><h2>Cleaning house</h2><div class="slide-content"><div class="paragraph"><p>Deprecated (for removal)</p></div>
-<div class="ulist"><ul><li><p>finalization ⑱ (<a href="https://openjdk.org/jeps/421">JEP 421</a>)</p></li></ul></div></div></section><section id="_finalization"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
-<div class="ulist"><ul><li><p><code>finalize()</code> methods</p></li><li><p>a JLS/GC machinery for them</p></li></ul></div></div></section><section id="_finalization_2"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>causes GC overhead and better alternatives exist</p></li><li><p>you can disable it with <code>--finalization=disabled</code></p></li><li><p>in a future release, <code>disabled</code> will be the default</p></li><li><p>in a later release, finalization will be removed</p></li></ul></div></div></section><section id="_finalization_3"><h2>Finalization</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>search for <code>finalize()</code> in your code and<br>
-replace with <code>try</code>-with-resources or <code>Cleaner</code> API</p></li><li><p>search for <code>finalize()</code> in your dependencies and<br>
-help remove them</p></li><li><p>run your app with <code>--finalization=disabled</code> and<br>
-closely monitor resource behavior (e.g. file handles)</p></li></ul></div></div></section><section id="_integrity_by_default"><h2>Integrity by Default</h2><div class="slide-content"><div class="paragraph"><p>Deprecated (for removal):</p></div>
-<div class="ulist"><ul><li><p>memory access via <code>Unsafe</code> ㉔ (<a href="https://openjdk.org/jeps/498">JEP 498</a>)</p></li></ul></div>
-<div class="paragraph"><p>Disallow by default:</p></div>
-<div class="ulist"><ul><li><p>mutating final fields ㉖ (<a href="https://openjdk.org/jeps/500">JEP 500</a>)</p></li><li><p>JNI ㉔ (<a href="https://openjdk.org/jeps/472">JEP 472</a>)</p></li><li><p>dynamic agents ㉑ (<a href="https://openjdk.org/jeps/451">JEP 451</a>)</p></li></ul></div></div></section><section id="_unsafe_memory_access"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
-<div class="ulist"><ul><li><p>methods on <code>sun.misc.Unsafe</code></p></li><li><p>allow direct memory access</p></li></ul></div></div></section><section id="_unsafe_memory_access_2"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>superseeded by<br>
-VarHandles (<a href="https://openjdk.org/jeps/193">JEP 193</a>)
-and FFM (<a href="https://openjdk.org/jeps/454">JEP 454</a>)</p></li><li><p>will be phased out:</p><div class="olist arabic"><ol class="arabic"><li><p>deprecation and compile-time warning ㉓</p></li><li><p>run-time warning ㉔</p></li><li><p>exception on invocation</p></li><li><p>methods removed</p></li></ol></div></li></ul></div></div></section><section id="_unsafe_memory_access_3"><h2>Unsafe Memory Access</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>find with <code>--sun-misc-unsafe-memory-access</code>:</p><div class="ulist"><ul><li><p><code>warn</code>: issue run-time warnings ㉔</p></li><li><p><code>debug</code>: same with more info</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div></li><li><p>report and help fix!</p></li></ul></div></div></section><section id="_final_field_mutation"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
-<div class="ulist"><ul><li><p>parts of the reflecion API (⇝ <code>setAccessible</code>)</p></li><li><p>can change values of most final fields</p></li></ul></div></div></section><section id="_final_field_mutation_2"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>causes issues for:</p><div class="ulist"><ul><li><p>correctness (any code can change any field)</p></li><li><p>performance (e.g. constant folding)</p></li></ul></div></li><li><p>remains intact but app owner should opt in</p></li><li><p>Java 26 issues warnings on final field muation,<br>
-except where explicitly enabled</p></li><li><p>a future version will disallow it where not enabled</p></li></ul></div></div></section><section id="_final_field_mutation_3"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>use <code>--enable-final-field-mutation</code> to allow<br>
-specified modules to mutate final fields</p></li><li><p>use <code>--illegal-final-field-mutation</code> for other code</p></li></ul></div></div></section><section id="_final_field_mutation_4"><h2>Final Field Mutation</h2><div class="slide-content"><div class="paragraph"><p>Three options for illegal mutation:</p></div>
-<div class="ulist"><ul><li><p><code>allow</code>: allow without warning</p></li><li><p><code>warn</code>: issue run-time warnings ㉖</p></li><li><p><code>debug</code>: same with more info</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div>
-<div class="paragraph"><p>In a future release, <code>deny</code> will become the only mode.</p></div>
-<div class="paragraph"><p>Prepare now by enabling mutation where necessary<br>
-plus <code>--illegal-final-field-mutation=deny</code>.</p></div></div></section><section id="_jni"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
-<div class="ulist"><ul><li><p>machinery that allows Java programs<br>
-to interact with native libraries</p></li></ul></div></div></section><section id="_jni_2"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>native code can undermine Java&#8217;s integrity</p></li><li><p>remains intact but app owner should opt in</p></li></ul></div></div></section><section id="_jni_3"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>use <code>--enable-native-access</code> to allow<br>
-access to restricted JNI/FFM methods</p></li><li><p>use <code>--illegal-native-access</code> for other code</p></li></ul></div></div></section><section id="_jni_4"><h2>JNI</h2><div class="slide-content"><div class="paragraph"><p>Three options for illegal native access:</p></div>
-<div class="ulist"><ul><li><p><code>allow</code>: allow without warning</p></li><li><p><code>warn</code>: issue run-time warnings ㉔</p></li><li><p><code>deny</code>: throw exceptions</p></li></ul></div>
-<div class="paragraph"><p>In a future release, <code>deny</code> will become the only mode.</p></div>
-<div class="paragraph"><p>Prepare now by enabling native access where necessary<br>
-plus <code>--illegal-native-access=deny</code>.</p></div></div></section><section id="_agents"><h2>Agents</h2><div class="slide-content"><div class="paragraph"><p>What it is:</p></div>
-<div class="ulist"><ul><li><p>a component that transforms byte code</p></li><li><p>uses <code>java.lang.instrument</code> or JVM TI</p></li><li><p>launches with JVM or attaches later ("dynamic")</p></li></ul></div></div></section><section id="_dynamic_agents"><h2>Dynamic agents</h2><div class="slide-content"><div class="paragraph"><p>What you need to know:</p></div>
-<div class="ulist"><ul><li><p>remains intact but app owner should opt in</p></li><li><p>nothing changed yet</p></li><li><p>in a future release, dynamic attach will be<br>
-disabled by default</p></li><li><p>enable with <code>-XX:+EnableDynamicAgentLoading</code></p></li></ul></div></div></section><section id="_dynamic_agents_2"><h2>Dynamic agents</h2><div class="slide-content"><div class="paragraph"><p>What you need to do:</p></div>
-<div class="ulist"><ul><li><p>run your app with <code>-XX:-EnableDynamicAgentLoading</code></p></li><li><p>observe closely</p></li><li><p>investigate necessity of dynamic agents</p></li></ul></div></div></section><section id="_more_7"><h2>More</h2><div class="slide-content"><div class="ulist"><ul><li><p>📝 all the aforementioned JEPs</p></li><li><p>📝 <a href="https://openjdk.org/jeps/8305968">JEP draft: Integrity by Default</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=ucdzGd-f8as">Why Is Integrity by Default So Important?</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=3HnH6G_zcP0">Future Java - Prepare Your Codebase Now!</a></p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=5jIkRqBuSBs">How to Upgrade to Java 21</a> and <a href="https://www.youtube.com/watch?v=9azNjz7s1Ck">Java 25</a></p></li></ul></div></div></section></section>
-<section><section id="_java_27_14"><h2>Java 27</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>Java 22 to 25</td></tr> <tr><td>Java 26</td></tr> <tr><td>Java 27</td></tr> <tr><td>Deprecations & Removals</td></tr> <tr class="toc-current"><td>Java 28</td></tr> </table> </p></div></div></section><section id="_java_28_in_a_nutshell"><h2>Java 28 in a Nutshell</h2><div class="slide-content"><div class="paragraph"><p>Finalization:</p></div>
-<div class="ulist"><ul><li><p>PEM API - <a href="https://openjdk.org/jeps/542">JEP 542</a></p></li><li><p>structured concurrency API - <a href="https://openjdk.org/jeps/543">JEP 543</a></p></li></ul></div>
+<div class="paragraph"><p>(Custom parameters/providers can be configured.)</p></div></div></section><section id="_more_5"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Final in JDK 28.</p></div>
+<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/542">JEP 542</a>: PEM Encodings of Cryptographic Objects</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=hqvMn2SwKiI">Java 25 Encodes PEM</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_8"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_java_performance"><h2>Java Performance</h2><div class="slide-content"><div class="paragraph"><p>Java has really good peak performance,<br>
+but also tends to have:</p></div>
+<div class="ulist"><ul><li><p>slow startup time</p></li><li><p>slow warmup time</p></li></ul></div>
+<div class="paragraph"><p>This is due to a lot of early work<br>
+(e.g. class loading, profiling, JIT).</p></div></div></section><section id="_aotcache"><h2>AOTCache</h2><div class="slide-content"><div class="paragraph"><p>Project Leyden introduces the <em>AOTCache</em>:</p></div>
+<div class="ulist"><ul><li><p>observe the JVM</p></li><li><p>capture decisions in an AOTCache</p></li><li><p>use as "initial state" during future run</p></li><li><p>fall back to live observation/optimization<br>
+if necessary and possible</p></li></ul></div></div></section><section id="_aot_computation"><h2>AOT computation</h2><div class="slide-content"><div class="paragraph"><p>Creating and using the AOTCache:</p></div>
+<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-sh" data-lang="sh"># training run (⇝ AOTCache)
+$ java -XX:AOTCacheOutput=app.aot
+       -cp app.jar com.example.App ...
+# production run (AOTCache ⇝ performance)
+$ java -XX:AOTCache=app.aot
+       -cp app.jar com.example.App ...</code></pre></div></div></div></section><section id="_class_loading_linking"><h2>Class loading &amp; linking</h2><div class="slide-content"><div class="quoteblock"><blockquote><div class="paragraph"><p>Improve startup time by making the classes of an application instantly available, in a loaded and linked state, when the HotSpot JVM starts.</p></div></blockquote></div>
+<div class="paragraph"><p>Spring PetClinic benchmarks:</p></div>
+<div class="ulist"><ul><li><p>up to ~40% startup time reduction</p></li><li><p>AOT cache size of ~130 MB</p></li></ul></div></div></section><section id="_method_profiling"><h2>Method profiling</h2><div class="slide-content"><div class="quoteblock"><blockquote><div class="paragraph"><p>Improve warmup time by making method-execution profiles from a previous run of an application instantly available, when the HotSpot Java Virtual Machine starts.</p></div></blockquote></div>
+<div class="paragraph"><p>Benchmark of a 100_000x loop over a simple stream:</p></div>
+<div class="ulist"><ul><li><p>~20% run time reduction</p></li><li><p>AOT cache size increased by ~2.5%</p></li></ul></div></div></section><section id="_streaming_cached_objects"><h2>Streaming cached objects</h2><div class="slide-content"><div class="quoteblock"><blockquote><div class="paragraph"><p>Making it possible to load cached Java objects sequentially into memory from a neutral, GC-agnostic format.</p></div></blockquote></div>
+<div class="ulist"><ul><li><p>allows use of any garbage collector</p></li><li><p>does not block when initializing heap</p></li><li><p>takes longer for warm starts and<br>
+requires a CPU core</p></li></ul></div>
+<div class="paragraph"><p>(Note: The cache contains <em>no</em> application instances.)</p></div></div></section><section id="_code_compilation"><h2>Code Compilation</h2><div class="slide-content"><div class="quoteblock"><blockquote><div class="paragraph"><p>Improve startup and warmup time by making optimized native code for an application instantly available when the HotSpot JVM starts.</p></div></blockquote></div>
+<div class="paragraph"><p>Benchmarks with <code>javac</code>:</p></div>
+<div class="ulist"><ul><li><p>~15% startup time reduction</p></li><li><p>~75% fewer warmup iterations</p></li></ul></div></div></section><section data-background-color="white" data-background-image="images/leyden-speedup-code-cache-projects.png" data-background-size="contain" data-state="empty"></section><section data-background-color="white" data-background-image="images/leyden-speedup-code-cache-time.png" data-background-size="contain" data-state="empty"></section><section id="_aot_limitations"><h2>AOT limitations</h2><div class="slide-content"><div class="ulist"><ul><li><p>for code compilation: AArch64 or x64</p></li><li><p>training vs production:</p><div class="ulist"><ul><li><p>same JDK release / architecture / OS</p></li><li><p>for code compilation: same CPU features &amp; GC</p></li><li><p>consistent class path</p></li><li><p>consistent module options</p></li></ul></div></li><li><p>limited use of JVMTI agents</p></li></ul></div>
+<div class="paragraph"><p>Otherwise, unsuitable portions are ignored.</p></div></div></section><section id="_more_6"><h2>More</h2><div class="slide-content"><div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/483">JEP 483</a>: AOT Class Loading and Linking ㉔</p></li><li><p>📝 <a href="https://openjdk.org/jeps/515">JEP 515</a>: AOT Method Profiling ㉕</p></li><li><p>📝 <a href="https://openjdk.org/jeps/514">JEP 514</a>: AOT CLI Ergonomics ㉕</p></li><li><p>📝 <a href="https://openjdk.org/jeps/516">JEP 516</a>: AOT Object Caching with Any GC ㉖</p></li><li><p>📝 <a href="https://openjdk.org/jeps/544">JEP 544</a>: AOT Code Compilation ㉘</p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_9"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_valhalla_reset"><h2>Valhalla reset</h2><div class="slide-content"><div class="paragraph"><p>You&#8217;ve probably heard a lot about Project Valhalla:</p></div>
+<div class="ulist"><ul><li><p>indirection and flattening</p></li><li><p>object headers and density</p></li><li><p>identity and custom primitives</p></li><li><p>universal and specialized generics</p></li><li><p>performance benefits</p></li></ul></div>
+<div class="paragraph"><p><em>Forget all that for now!</em></p></div></div></section><section id="_identity"><h2>Identity</h2><div class="slide-content"><div class="paragraph"><p>Current state:</p></div>
+<div class="ulist"><ul><li><p>all reference types have identity</p></li><li><p>identity distinguishes objects</p></li><li><p>many equal immutable objects are interchangeable<br>
+(e.g. two <code>LocalDate.of(2026, 7, 31)</code>)</p></li></ul></div></div></section><section id="_confusing_identity_integer"><h2>Confusing Identity: Integer</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">Integer x1 = new Integer(0);
+Integer y1 = new Integer(0);
+var identical1 = x1 == y1; // ?</code></pre></div></div>
+<div class="listingblock fragment"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">Integer x2 = 0;
+Integer y2 = 0;
+var identical2 = x2 == y2; // ?</code></pre></div></div>
+<div class="listingblock fragment"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">Integer x3 = 2026;
+Integer y3 = 2026;
+var identical3 = x3 == y3; // ?</code></pre></div></div></div></section><section id="_confusing_identity_string"><h2>Confusing Identity: String</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var x1 = new String("0");
+var y1 = new String("0");
+var identical1 = x1 == y1; // ?</code></pre></div></div>
+<div class="listingblock fragment"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var x2 = "0";
+var y2 = "0";
+var identical2 = x2 == y2; // ?</code></pre></div></div>
+<div class="listingblock fragment"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var x3 = "0";
+var y3 = "" + RandomGenerator
+	.getDefault()
+	.nextInt(1);
+var identical3 = x3 == y3; // ?</code></pre></div></div></div></section><section id="_identity_2"><h2>Identity</h2><div class="slide-content"><div class="paragraph"><p>For many immutable classes:</p></div>
+<div class="ulist"><ul><li><p>identity is meaningless</p></li><li><p>identity can cause confusion</p></li><li><p>identity comes with a run-time cost</p></li></ul></div>
+<div class="paragraph"><p>Wouldn&#8217;t it be nice to be able to opt out of identity?</p></div></div></section><section id="_value_classes"><h2>Value classes</h2><div class="slide-content"><div class="paragraph"><p>Enter JEP 401 in JDK 28 with <code>--enable-preview</code>:</p></div>
+<div class="quoteblock"><blockquote><div class="paragraph"><p>We introduce <em>value objects</em> to model simple immutable data. A value object is an instance of a <em>value class</em>, declared with the <code>value</code> modifier. Classes without the value modifier are <em>identity classes</em>, and their instances are <em>identity objects</em>.</p></div></blockquote></div></div></section><section id="_platform_value_classes"><h2>Platform value classes</h2><div class="slide-content"><div class="paragraph"><p>With previews enabled, 30 JDK classes are value classes:</p></div>
+<div class="ulist"><ul><li><p>primitive wrappers</p></li><li><p><code>Optional</code> types</p></li><li><p>many date/time API types</p></li></ul></div></div></section><section id="_custom_value_classes"><h2>Custom value classes</h2><div class="slide-content"><div class="paragraph"><p>You can create your own by adding <code>value</code>:</p></div>
+<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">value class ComplexNumber {
+	// ...
+}
+
+value record Point(int x, int y) {
+	// ...
+}</code></pre></div></div>
+<div class="paragraph"><p>(Fun fact: The only new syntax is <code>value</code>.)</p></div></div></section><section id="_business_as_usual"><h2>Business as usual</h2><div class="slide-content"><div class="quoteblock"><blockquote><div class="paragraph"><p>In most respects, value objects work the way that objects have always worked in the language: They have fields and methods, they are handled by reference, and their references can be <code>null</code>.</p></div></blockquote></div></div></section><section id="_declaration_differences"><h2>Declaration differences</h2><div class="slide-content"><div class="paragraph"><p>Declaration site restrictions:</p></div>
+<div class="ulist"><ul><li><p>fields and class are final</p></li><li><p>can&#8217;t extends identity classes<br>
+(except <code>java.lang.Object</code>)</p></li><li><p>by default, construction code runs<br>
+during early construction</p></li></ul></div></div></section><section id="_behavioral_differences"><h2>Behavioral differences</h2><div class="slide-content"><div class="paragraph"><p>Behavioral differences vs identity classes:</p></div>
+<div class="ulist"><ul><li><p><code>new</code> may not allocate a fresh object</p></li><li><p><code>==</code> does a field-wise comparison</p></li></ul></div>
+<div class="paragraph"><p>Behavioral restrictions:</p></div>
+<div class="ulist"><ul><li><p>no deep reflection</p></li><li><p>no object monitor interaction</p></li><li><p>no finalization</p></li><li><p>limited serialization (records or proxies)</p></li><li><p>no GC interaction</p></li></ul></div>
+<div class="paragraph"><p>What other benefits can we get?</p></div></div></section><section id="_optimizations"><h2>Optimizations</h2><div class="slide-content"><div class="paragraph"><p>Optimization of value objects:</p></div>
+<div class="ulist"><ul><li><p>JVM can flatten and scalarize some references</p></li><li><p>flattening is limited to small values</p></li><li><p>scalarization is more universally applicable</p></li></ul></div>
+<div class="paragraph"><p>But, as (almost) always in Java:</p></div>
+<div class="ulist"><ul><li><p>write maintainable code</p></li><li><p>use constructs semantically</p></li><li><p>rely on JVM for optimization</p></li></ul></div></div></section><section id="_future_work"><h2>Future work</h2><div class="slide-content"><div class="paragraph"><p>Project Valhalla has a long way to go:</p></div>
+<div class="ulist"><ul><li><p>manage nullity and atomicity to increase flattening</p></li><li><p>introduce type classes for limited operator overloading</p></li><li><p>add universal and specialized generics<br>
+for a better language and more flattening</p></li></ul></div></div></section><section id="_more_7"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>First preview in JDK 28.</p></div>
+<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/401">JEP 401</a>: Value Objects</p></li><li><p>📝 State of Valhalla</p><div class="ulist"><ul><li><p><a href="https://openjdk.org/projects/valhalla/design-notes/state-of-valhalla/01-background">Part 1: The Road to Valhalla</a></p></li><li><p><a href="https://openjdk.org/projects/valhalla/design-notes/state-of-valhalla/02-object-model">Part 2: The Language Model</a></p></li><li><p><a href="https://openjdk.org/projects/valhalla/design-notes/state-of-valhalla/03-vm-model">Part 3: The JVM Model</a></p></li></ul></div></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=Dhn-JgZaBWo">Valhalla - Java&#8217;s Epic Refactor</a> (Dec 2024)</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=Gz7Or9C0TpM">Growing the Java Language</a> (Aug 2025)</p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_10"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_laziness"><h2>Laziness</h2><div class="slide-content"><div class="paragraph"><p>Deferring computation is interesting&#8230;&#8203;</p></div>
+<div class="ulist"><ul><li><p>if it takes long</p></li><li><p>if later execution creates better results</p></li><li><p>if we may not need to do it</p></li></ul></div>
+<div class="paragraph"><p>But has tradeoffs:</p></div>
+<div class="ulist"><ul><li><p>more complexity</p></li><li><p>increased tail-end latency</p></li></ul></div>
+<div class="paragraph"><p>Java and our programs are lazy in many regards.</p></div></div></section><section id="_laziness_in_java"><h2>Laziness in Java</h2><div class="slide-content"><div class="paragraph"><p>Program infrastructure is built on fields.</p></div>
+<div class="paragraph"><p>Lazy field initialization:</p></div>
+<div class="ulist"><ul><li><p>is harder to get right</p></li><li><p>prevents <code>final</code>:</p><div class="ulist"><ul><li><p>less maintainable</p></li><li><p>no constant folding</p></li></ul></div></li></ul></div></div></section><section id="_double_checked_locking"><h2>Double-checked Locking</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">private volatile LoginService login;
+
+private LoginService getLogin() {
+	var login = this.login;
+	if (login == null) {
+		synchronized (this) {
+			login = this.login;
+			if (login == null)
+				this.login = login =
+					LoginService.initialize();
+		}
+	}
+	return login;
+}</code></pre></div></div></div></section><section id="_lazy_constants"><h2>Lazy constants</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">public class UserController {
+
+	private final LazyConstant&lt;LoginService&gt; login;
+
+	public UserController() {
+		this.login = LazyConstant
+			.of(LoginService::initialize);
+		// using `login` later...
+		IO.println(login.get());
+	}
+
+}</code></pre></div></div></div></section><section id="_properties_2"><h2>Properties</h2><div class="slide-content"><div class="paragraph"><p>Lazy constants:</p></div>
+<div class="ulist"><ul><li><p>are easy to use</p></li><li><p>are truly final<br>
+⇝ allow constant folding</p></li></ul></div>
+<div class="paragraph"><p>Best of both worlds.</p></div></div></section><section id="_behavior"><h2>Behavior</h2><div class="slide-content"><div class="paragraph"><p>Details:</p></div>
+<div class="ulist"><ul><li><p>initializer executes at most once</p></li><li><p>no cancellation/timeout</p></li><li><p><code>equals</code> compares <code>LazyConstant</code> identity</p></li></ul></div>
+<div class="paragraph"><p>Error cases:</p></div>
+<div class="ulist"><ul><li><p>rejects <code>null</code> and cycles</p></li><li><p>if initializer fails, each <code>get</code> throws</p></li></ul></div>
+<div class="paragraph"><p>All errors surface as<br>
+<code>NoSuchElementException</code> (with cause).</p></div></div></section><section id="_lazy_collections"><h2>Lazy collections</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var list = List.ofLazy(2, index -&gt; "" + index);
+var map = Map.ofLazy(Set.of(0, 1), key -&gt; "" + key);
+var set = Set.ofLazy(Set.of(0, 1), this::isInSet);</code></pre></div></div></div></section><section id="_lazy_collections_2"><h2>Lazy collections</h2><div class="slide-content"><div class="paragraph"><p>Details:</p></div>
+<div class="ulist"><ul><li><p>initializer executes at most once <em>per element</em></p></li><li><p>collections are unmodifiable</p></li><li><p><code>equals</code> evaluates all elements<br>
+(<code>Collection</code> requires this)</p></li></ul></div>
+<div class="paragraph"><p>Error cases like before.</p></div></div></section><section id="_more_8"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>Fourth preview in JDK 28.</p></div>
+<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/547">JEP 547</a>: Lazy Constants</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=BZlXZyXA4jY">LazyConstants in JDK 26</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_11"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_json_api"><h2>JSON API</h2><div class="slide-content"><div class="paragraph"><p>A simple API to parse, traverse, and format JSON:</p></div>
+<div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">var jsonDoc = """
+	{
+		"users": [
+			{ "name": "John Doe" },
+			{ "name": "Jane Doe" }
+		]
+	}
+	""";
+
+JsonValue json = Json.parse(jsonDoc);</code></pre></div></div></div></section><section id="_jsonvalue"><h2>JsonValue</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">public sealed interface JsonValue permits
+		JsonObject, JsonArray, JsonNull
+		JsonString, JsonNumber, JsonBoolean {
+
+	// ...
+
+}</code></pre></div></div></div></section><section id="_jsonvalue_api"><h2>JsonValue API</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">String asString();
+double asDouble();
+long asLong();
+int asInt();
+boolean asBoolean();
+
+List&lt;JsonValue&gt; asList();
+
+Map&lt;String, JsonValue&gt; asMap();
+JsonValue get(String name);
+JsonValue get(int index);
+
+Optional&lt;JsonValue&gt; tryGet(String name);
+Optional&lt;JsonValue&gt; tryValue();</code></pre></div></div></div></section><section id="_using_jsonvalue"><h2>Using JsonValue</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">JsonValue json = Json.parse(jsonDoc);
+// if structure is known
+var name = json
+	.get("users")
+	.get(0)
+	.get("name");
+var names = json
+	.get("users")
+	.asList().stream()
+	.map((JsonValue user) -&gt; user.get("name"))
+	.toList();</code></pre></div></div></div></section><section id="_using_jsonvalue_2"><h2>Using JsonValue</h2><div class="slide-content"><div class="listingblock"><div class="content"><pre class="highlight"><code class="language-java" data-lang="java">JsonValue json = Json.parse(jsonDoc);
+// if structure is unknown
+switch (json) {
+	case JsonString string -&gt; // ...
+	case JsonNumber number -&gt; // ...
+	// ...
+}</code></pre></div></div></div></section><section id="_advanced_features"><h2>Advanced features</h2><div class="slide-content"><div class="paragraph"><p>This API is a "JSON starter set":</p></div>
+<div class="ulist"><ul><li><p>no parsing configuration</p></li><li><p>no streaming</p></li><li><p>no data binding</p></li></ul></div>
+<div class="paragraph"><p>Advanced features are left to ecosystem projects.</p></div></div></section><section id="_more_9"><h2>More</h2><div class="slide-content"><div class="paragraph"><p>The JSON API is incubating for the first time in JDK 28.</p></div>
+<div class="ulist"><ul><li><p>📝 <a href="https://openjdk.org/jeps/540">JEP 540</a>: Simple JSON API (Incubator)</p></li><li><p>🎥 <a href="https://www.youtube.com/watch?v=-4gCNsoPAmQ">JSON API + Valhalla Progress + LTS ❤️ PQC</a></p></li></ul></div></div></section></section>
+<section><section id="_java_26_28_12"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p> <table class="toc"> <tr><td>&#8230;&#8203;</td></tr> <tr class="toc-current"><td>Java 28</td></tr> <tr><td style="padding-left: 2em;">Structured Concurrency</td></tr> <tr><td style="padding-left: 2em;">PEM Encoding</td></tr> <tr><td style="padding-left: 2em;">AOT Code Compilation</td></tr> <tr><td style="padding-left: 2em;">Value Classes 🔭</td></tr> <tr><td style="padding-left: 2em;">Lazy Constants 🔭</td></tr> <tr><td style="padding-left: 2em;">JSON API 🦠</td></tr> <tr class="toc-current"><td style="padding-left: 2em;">The Rest</td></tr> </table> </p></div></div></section><section id="_java_28_in_a_nutshell"><h2>Java 28 in a Nutshell</h2><div class="slide-content"><div class="paragraph"><p>⚠️ <em>No more primitive patterns!</em> ⚠️</p></div>
 <div class="paragraph"><p>Final features:</p></div>
-<div class="ulist"><ul><li><p>AOT code compilation - <a href="https://openjdk.org/jeps/544">JEP 544</a></p></li><li><p>ZGC faster startup/warmup - <a href="https://openjdk.org/jeps/545">JEP 545</a></p></li><li><p>ZGC adaptive heap sizing - <a href="https://openjdk.org/jeps/546">JEP 546</a></p></li></ul></div></div></section><section id="_java_28_in_a_nutshell_2"><h2>Java 28 in a Nutshell</h2><div class="slide-content"><div class="paragraph"><p>New previews/incubations:</p></div>
-<div class="ulist"><ul><li><p>value objects - <a href="https://openjdk.org/jeps/401">JEP 401</a></p></li><li><p>strict field initialization - <a href="https://openjdk.org/jeps/539">JEP 539</a></p></li><li><p>simple JSON API - <a href="https://openjdk.org/jeps/540">JEP 540</a></p></li></ul></div></div></section></section>
-<section id="_java_22_27"><h2>Java 22-27</h2><div class="slide-content"><div class="paragraph"><p>Major achievements:</p></div>
-<div class="ulist"><ul><li><p>pave the on-ramp</p></li><li><p>add essential lower-level APIs</p></li><li><p>improve tooling and performance</p></li><li><p>introduce AOT workflow</p></li></ul></div>
-<div class="paragraph"><p>Get JDK 27 at <a href="https://jdk.java.net/27/">jdk.java.net/27</a>.</p></div></div></section>
+<div class="ulist"><ul><li><p>ZGC faster startup/warmup - <a href="https://openjdk.org/jeps/545">JEP 545</a></p></li><li><p>ZGC adaptive heap sizing - <a href="https://openjdk.org/jeps/546">JEP 546</a></p></li></ul></div>
+<div class="paragraph"><p>New previews/incubations:</p></div>
+<div class="ulist"><ul><li><p>strict field initialization - <a href="https://openjdk.org/jeps/539">JEP 539</a></p></li></ul></div></div></section></section>
+<section id="_java_26_28_13"><h2>Java 26-28</h2><div class="slide-content"><div class="paragraph"><p>Major achievements:</p></div>
+<div class="ulist"><ul><li><p>finalizes core APIs</p></li><li><p>continues AOT work</p></li><li><p>improves GCs</p></li><li><p>starts exciting previews</p></li></ul></div>
+<div class="paragraph"><p>Get JDK 27 at <a href="https://jdk.java.net/27/">jdk.java.net/27</a>.</p></div>
+<div class="paragraph"><p>Get JDK 28 EA at <a href="https://jdk.java.net/28/">jdk.java.net/28</a>.</p></div></div></section>
 <section id="_so_long" data-background-image="../_images/question-mark-9644fc1f.jpg" data-background-size="cover"><h2>So long&#8230;&#8203;</h2><div class="slide-content">
 <div style="float: left; width: 45%; margin: 0;">
 	<a href="https://www.manning.com/books/the-java-module-system?a_aid=nipa&a_bid=869915cb"><img src="../_images/cover-jms-4e5e400d.png" style="margin: 0;"></a>
